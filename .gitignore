@@ -1,0 +1,33 @@
+# Virtual Environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local config (keep per-machine settings out of Git)
+config.json
+
+# Model weights (keep folder structure via .gitkeep)
+*.pt
+*.pth
+*.onnx
+weights/*
+!weights/.gitkeep
+
+# Logs and recorded events (keep folder structure via .gitkeep)
+logs/*
+!logs/.gitkeep
+outputs/*
+!outputs/.gitkeep
+
+# Local test videos
+*.mp4
+*.avi
+*.mkv
+
+# OS / Temp
+.DS_Store
+Thumbs.db
